@@ -41,7 +41,7 @@ An interactive dashboard showcasing customer shopping patterns, key metrics, and
 
 ##  👩‍💻  About Me
 
-- **Areeba Majeed Khan | Data Analyst & Data Engineer**
+**Areeba Majeed Khan | Data Analyst & Data Engineer**
 
 I am a Data Analyst and Data Engineer passionate about transforming raw data into meaningful insights and building efficient, data-driven solutions. I work with Python, SQL, MySQL, and Power BI to analyze data, uncover trends, and create impactful visualizations.My interests include data analysis,data engineering, database management, data transformation, business intelligence, and data storytelling. I continuously strive to enhance my technical and analytical skills while leveraging data to solve problems and support informed business decisions.
 
