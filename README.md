@@ -5,17 +5,17 @@ An end-to-end data analytics project focused on analyzing customer shopping beha
 business insights using Python, SQL, and Power BI.
 
 ## 📂 Dataset
-Source: Customer Shopping Behavior Dataset
-Format: CSV
-Description: Customer shopping data used to analyze purchasing patterns and business trends.
+- **Source:** Customer Shopping Behavior Dataset
+- **Format:** CSV
+- **Description:** Customer shopping data used to analyze purchasing patterns and business trends.
 
 ## 🛠️ Tools & Technologies
-🐍 Python: Data analysis and cleaning.
-🐼 Pandas & NumPy: Data manipulation.
-🗄️ MySQL Server: SQL queries and analysis.
-📊 Power BI: Interactive dashboard.
-🎨 Gamma: Presentation creation.
-📓 Jupyter Notebook: Python analysis.
+- **Python:** Data analysis and cleaning.
+- **Pandas & NumPy:** Data manipulation.
+- **MySQL Server:** SQL queries and analysis.
+- **Power BI:** Interactive dashboard.
+- **Gamma:** Presentation creation.
+- **Jupyter Notebook:** Python analysis.
 
 ## 🔄 Project Workflow
 📥 Data Loading: Imported and inspected the dataset using Python.
