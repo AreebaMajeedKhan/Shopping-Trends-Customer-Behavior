@@ -1,11 +1,11 @@
-# 📊  Customer Shopping Behavior – Data Analytics Project
+# 📊  Shopping Trends & Customer Behavior – Data Analytics Project
 
 ## 📌 Overview
 An end-to-end data analytics project focused on analyzing customer shopping behavior, identifying trends, and generating actionable 
 business insights using Python, SQL, and Power BI.
 
 ## 📂 Dataset
-- **Source:** Customer Shopping Behavior Dataset
+- **Source:** [Customer Shopping Behavior Dataset] (https://github.com/AreebaMajeedKhan/Shopping-Trends-Customer-Behavior/blob/main/customer_shopping_behavior.csv)
 - **Format:** CSV
 - **Description:** Customer shopping data used to analyze purchasing patterns and business trends.
 
